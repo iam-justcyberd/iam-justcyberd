@@ -58,13 +58,22 @@ I'm particularly interested in:
 
 ---
 
-## `CERTIFICATIONS & LEARNING`
+## `## 🏅 CERTIFICATIONS & LEARNING
 
-- ISC2 Certified in Cybersecurity (CC)
-- TryHackMe – Linux Learning Modules
-- TryHackMe – Networking Learning Paths
-- Google Cybersecurity Certificate – In Progress
+### 🎓 Certifications
+- 🛡️ ISC2 Certified in Cybersecurity (CC) — Passed
 
+### ✅ Completed Learning
+
+- TryHackMe — Linux Learning Modules
+- TryHackMe — Introduction to Networking
+- TryHackMe — What's Networking?
+- Cisco Networking Academy — Introduction to Cybersecurity
+- Cisco Networking Academy — Networking Basics
+
+### 🔄 Currently Learning
+
+- Google Cybersecurity Professional Certificate
 ---
 
 ## `MY APPROACH`
