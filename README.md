@@ -1,6 +1,6 @@
 
 
-![SOC Analyst Banner](https://capsule-render.vercel.app/api?type=waving&color=0:071B18,50:087F5B,100:00D9FF&height=200&section=header&text=CYBERD&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOC%20ANALYST%20%7C%20BLUE%20TEAM&descAlignY=60&descSize=18)
+![SOC Analyst Banner](https://capsule-render.vercel.app/api?type=waving&color=0:071B18,50:087F5B,100:00D9FF&height=200&section=header&text=CYBER D&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOC%20ANALYST%20%7C%20BLUE%20TEAM&descAlignY=60&descSize=18)
 # OLUWADAMILARE OGIDAN
 
 ### `Cybersecurity Student | Aspiring SOC Analyst | Blue Team`
