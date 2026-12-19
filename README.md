@@ -1,4 +1,73 @@
-## Hi there 👋
+
+# OLUWADAMILARE OGIDAN
+
+### `Cybersecurity Student | Aspiring SOC Analyst | Blue Team`
+
+> Building the knowledge and practical skills to understand, detect, investigate, and respond to cybersecurity threats.
+
+---
+
+## `whoami`
+
+I'm a Cybersecurity student interested in defensive security, security operations, and the evolving cybersecurity landscape.
+
+My current goal is to develop strong foundations in SOC operations while continuously improving my technical and analytical skills.
+
+I'm particularly interested in:
+
+- Security Operations Centre (SOC)
+- Blue Team Operations
+- Threat Detection & Analysis
+- Security Monitoring
+- Incident Response
+- AI Security
+  
+
+---
+
+## `TECHNICAL FOCUS`
+
+| Domain | Areas of Interest |
+|---|---|
+| Operating Systems | Linux, Kali Linux |
+| Networking | TCP/IP, DNS, Network Fundamentals |
+| Security Operations | SOC Fundamentals, Log Analysis |
+| Defensive Security | Threat Detection, Incident Response |
+| Security Tools | SIEM, Security Monitoring
+
+---
+
+## `CURRENTLY LEARNING`
+
+- SOC Operations and Defensive Security
+- Security Monitoring and SIEM Fundamentals
+- Linux Administration
+- Network Security
+- Threat Intelligence and Analysis
+
+---
+
+## `CERTIFICATIONS & LEARNING`
+
+- ISC2 Certified in Cybersecurity (CC)
+- TryHackMe – Linux Learning Modules
+- TryHackMe – Networking Learning Paths
+- Google Cybersecurity Certificate – In Progress
+
+---
+
+## `MY APPROACH`
+
+I believe cybersecurity is built through continuous learning, hands-on practice, curiosity, and consistency.
+
+This GitHub serves as a space to document my progress, share practical exercises, and build projects as I grow in the cybersecurity field.
+
+---
+
+### `LEARN. DETECT. INVESTIGATE. DEFEND.`
+
+<sub>Always learning. Always improving. Building towards a more secure digital world.</sub>
+
 
 <!--
 **iam-justcyberd/iam-justcyberd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
