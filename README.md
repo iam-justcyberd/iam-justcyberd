@@ -28,6 +28,15 @@ I'm particularly interested in:
 ---
 
 ## `TECHNICAL FOCUS`
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-Learning-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Kali_Linux-Learning-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Networking-Learning-0078D4?style=for-the-badge&logo=cisco&logoColor=white" />
+  <img src="https://img.shields.io/badge/SOC-Blue_Team-00A86B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/TryHackMe-Labs-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" />
+  <img src="https://img.shields.io/badge/SIEM-Exploring-00BCD4?style=for-the-badge" />
+</p>
+
 
 | Domain | Areas of Interest |
 |---|---|
